@@ -23,5 +23,10 @@ XGBoost
 - scikit-learn
 - xgboost
 
-## Author
-Geetharani
+## Team Members
+
+- Ramadugu Bhagyalakshmi (Team Lead)
+- Rachabanti Geetharani
+- John Banion Kodru
+- Veera Narayana Medikonda
+- Neha Kosanam
